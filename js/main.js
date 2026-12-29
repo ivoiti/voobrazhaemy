@@ -50,8 +50,9 @@ document.querySelectorAll('.facet__media video').forEach((v) => {
   const note = document.getElementById('treeNote');
   if (!note) return;
 
+  const dismissKey = note.dataset.dismissKey || 'winterScheduleNoteClosed2026';
   let closed = false;
-  try { closed = localStorage.getItem('winterScheduleNoteClosed2026') === '1'; } catch (e) {}
+  try { closed = localStorage.getItem(dismissKey) === '1'; } catch (e) {}
   if (closed) { note.remove(); return; }
 
   const open = () => {
@@ -63,7 +64,7 @@ document.querySelectorAll('.facet__media video').forEach((v) => {
 
   note.querySelector('.tree-note__close').addEventListener('click', () => {
     note.classList.remove('is-open');
-    try { localStorage.setItem('winterScheduleNoteClosed2026', '1'); } catch (e) {}
+    try { localStorage.setItem(dismissKey, '1'); } catch (e) {}
     setTimeout(() => note.remove(), 500);
   });
 })();

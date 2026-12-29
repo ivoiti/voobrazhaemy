@@ -81,6 +81,7 @@
     .zb2b .btn { margin-top: 18px; }
     @media (max-width: 560px) { .zb2b__grid { grid-template-columns: 1fr; } }
   </style>
+<link rel="stylesheet" href="css/january-2027.css?v=1">
 </head>
 <body class="page--interior">
 
@@ -128,16 +129,11 @@
 
   <!-- КАЛЕНДАРЬ открытых дат -->
   <div class="ztopics">
-<div class="ztopic" style="--c:#DF8C7B"><i></i><div><b>Реди-мейд</b></div></div>
-<div class="ztopic" style="--c:#BF8A0D"><i></i><div><b>Рисунок цветом</b></div></div>
-<div class="ztopic" style="--c:#2F5D8C"><i></i><div><b>Абстракция</b></div></div>
-<div class="ztopic" style="--c:#D2401E"><i></i><div><b>Портрет</b></div></div>
-<div class="ztopic" style="--c:#6B4E71"><i></i><div><b>Коллаж</b></div></div>
-<div class="ztopic" style="--c:#1D9E75"><i></i><div><b>Мандала</b></div></div>
-<div class="ztopic" style="--c:#B03A6E"><i></i><div><b>Гравюра</b></div></div>
-</div>
-
-  <div class="zdates"><b>Расписание ноября–декабря.</b> Дату подтвердим при записи. <a href="raspisanie.html">Посмотреть все встречи и новогодние практики →</a></div>
+    <div class="ztopic" style="--c:#DF8C7B"><i></i><div><b>Реди-мейд</b> · 10 и 17 января</div></div>
+    <div class="ztopic" style="--c:#BF8A0D"><i></i><div><b>Рисунок цветом</b> · 24 января</div></div>
+    <div class="ztopic" style="--c:#1D9E75"><i></i><div><b>Фрактал</b> · 31 января · Мандала «Я — Авторское»</div></div>
+  </div>
+  <div class="zdates"><b>Январь 2027 года.</b> По воскресеньям, 12:00–15:30. Дату подтвердим при записи. <a href="raspisanie.html">О встречах →</a></div>
 
   <div class="zcal-legend">Цветом отмечены даты сессий — нажмите на день, чтобы записаться</div>
   <div class="zcal-wrap" id="zcal" aria-live="polite">
@@ -210,137 +206,47 @@ const FAIL_MSG = 'Кажется, заявка не дошла. Попробуй
 /* ---- параметры расписания ---- */
 /* Темы цикла и их цвета — те же, что в печатном календаре сессий. */
 const THEMES = {
-  "d20261101": {
-    "name": "Рисунок цветом",
-    "sub": "",
-    "color": "#BF8A0D"
-  },
-  "d20261108": {
-    "name": "Абстракция",
-    "sub": "",
-    "color": "#2F5D8C"
-  },
-  "d20261114": {
-    "name": "Портрет",
-    "sub": "",
-    "color": "#D2401E"
-  },
-  "d20261115": {
-    "name": "Коллаж",
-    "sub": "",
-    "color": "#6B4E71"
-  },
-  "d20261128": {
-    "name": "Мандала",
-    "sub": "",
-    "color": "#1D9E75"
-  },
-  "d20261129": {
-    "name": "Портрет",
-    "sub": "",
-    "color": "#D2401E"
-  },
-  "d20261205": {
-    "name": "Коллаж",
-    "sub": "",
-    "color": "#6B4E71"
-  },
-  "d20261206": {
+  "d20270110": {
     "name": "Реди-мейд",
-    "sub": "",
+    "sub": "Я — Зеркальное",
     "color": "#DF8C7B"
   },
-  "d20261212": {
-    "name": "Мандала",
-    "sub": "",
-    "color": "#1D9E75"
+  "d20270117": {
+    "name": "Реди-мейд",
+    "sub": "Я — Зеркальное",
+    "color": "#DF8C7B"
   },
-  "d20261213": {
+  "d20270124": {
     "name": "Рисунок цветом",
-    "sub": "",
+    "sub": "Я — Социальное",
     "color": "#BF8A0D"
   },
-  "d20261219": {
-    "name": "Коллаж",
-    "sub": "",
-    "color": "#6B4E71"
-  },
-  "d20261220": {
-    "name": "Рисунок цветом",
-    "sub": "",
-    "color": "#BF8A0D"
-  },
-  "d20261226": {
-    "name": "Мандала",
-    "sub": "",
+  "d20270131": {
+    "name": "Фрактал",
+    "sub": "Я — Авторское · Мандала",
     "color": "#1D9E75"
-  },
-  "d20261227": {
-    "name": "Гравюра",
-    "sub": "",
-    "color": "#B03A6E"
   }
 };
 const SESSIONS = [
   {
-    "date": "2026-11-01",
-    "theme": "d20261101"
+    "date": "2027-01-10",
+    "theme": "d20270110"
   },
   {
-    "date": "2026-11-08",
-    "theme": "d20261108"
+    "date": "2027-01-17",
+    "theme": "d20270117"
   },
   {
-    "date": "2026-11-14",
-    "theme": "d20261114"
+    "date": "2027-01-24",
+    "theme": "d20270124"
   },
   {
-    "date": "2026-11-15",
-    "theme": "d20261115"
-  },
-  {
-    "date": "2026-11-28",
-    "theme": "d20261128"
-  },
-  {
-    "date": "2026-11-29",
-    "theme": "d20261129"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "d20261205"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "d20261206"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "d20261212"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "d20261213"
-  },
-  {
-    "date": "2026-12-19",
-    "theme": "d20261219"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "d20261220"
-  },
-  {
-    "date": "2026-12-26",
-    "theme": "d20261226"
-  },
-  {
-    "date": "2026-12-27",
-    "theme": "d20261227"
+    "date": "2027-01-31",
+    "theme": "d20270131"
   }
 ];
 const TIME    = '12:00–15:30';
-const ADDRESS = 'мастерская «Да-да!», Успенский пер., 5, Москва';
+const ADDRESS = 'мастерская «Да-да!», Успенский пер., 5, стр. 1, Москва';
 const RU_MONTHS = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
 const RU_MONTHS_GEN = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
 const RU_WD_SHORT = ['пн','вт','ср','чт','пт','сб','вс'];   // понедельник первым
@@ -409,10 +315,6 @@ function renderMonth(year, month, open) {
       cell.style.setProperty('--c', th.color);
       cell.title = th.name;
       cell.dataset.iso = key;
-      if (key.startsWith('2026-12-')) {
-        cell.classList.add('is-holiday');
-        cell.innerHTML = '<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 2 59 23H51L68 42H61L77 66H45V78H35V66H3L19 42H12L29 23H21Z" fill="currentColor"/></svg><span>' + d + '</span>';
-      }
       cell.setAttribute('role', 'button');
       cell.setAttribute('tabindex', '0');
       cell.addEventListener('click', () => chooseDate(key));
