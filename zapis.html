@@ -81,7 +81,7 @@
     .zb2b .btn { margin-top: 18px; }
     @media (max-width: 560px) { .zb2b__grid { grid-template-columns: 1fr; } }
   </style>
-<link rel="stylesheet" href="css/january-2027.css?v=2">
+<link rel="stylesheet" href="css/january-2027.css?v=3">
 </head>
 <body class="page--interior">
 
@@ -311,6 +311,7 @@ function renderMonth(year, month, open) {
       cell.style.setProperty('--c', th.color);
       cell.title = th.name;
       cell.dataset.iso = key;
+      cell.innerHTML = '<svg class="session-tree" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 2 59 23H51L68 42H61L77 66H45V78H35V66H3L19 42H12L29 23H21Z" fill="currentColor"/></svg><span class="session-tree__date">' + d + '</span>';
       cell.setAttribute('role', 'button');
       cell.setAttribute('tabindex', '0');
       cell.addEventListener('click', () => chooseDate(key));
